@@ -27,6 +27,6 @@
 ## Completed Session Routes
 ### ``` GET /api/completed/<user_id> ```
 ### ``` POST /api/completed/ ```
-### ``` DELETE /api/completed/<completed_id>
+### ``` DELETE /api/completed/<completed_id>```
 
 
