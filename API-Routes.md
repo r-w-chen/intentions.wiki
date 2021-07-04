@@ -14,7 +14,7 @@
 ### ``` DELETE /api/exercises/<exercise_id>```
 
 ## Sessions Routes
-### ``` GET /api/sessions/<skill_id>```
+### ``` GET /api/sessions/<user_id>```
 ### ``` POST /api/sessions/```
 ### ``` PUT /api/sessions/<session_id>```
 ### ``` DELETE /api/sessions/<session_id>```
